@@ -1,0 +1,506 @@
+:root {
+  --navy: #1f3864;
+  --gold: #b08d00;
+  --light-bg: #eef2f7;
+  --border: #d7dee6;
+  --danger: #b3261e;
+  --success: #1e7a34;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f6f8fa;
+  color: #1c1c1c;
+}
+
+.topbar {
+  background: var(--navy);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  flex-wrap: wrap;
+}
+
+.topbar .brand {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.topbar nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 18px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.topbar nav a:hover,
+.topbar nav a.active {
+  background: var(--gold);
+}
+
+.content {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 20px 40px;
+}
+
+.footer {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+  padding: 20px;
+}
+
+h1 {
+  color: var(--navy);
+  font-size: 26px;
+  margin-bottom: 4px;
+}
+
+h2 {
+  color: var(--navy);
+  font-size: 20px;
+  margin-top: 30px;
+}
+
+.subtitle {
+  color: #666;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 18px;
+  text-align: center;
+}
+
+.card .num {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.card .label {
+  color: #666;
+  margin-top: 4px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--navy);
+  color: #fff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn:hover { opacity: 0.9; }
+
+.btn.gold { background: var(--gold); }
+.btn.danger { background: var(--danger); }
+.btn.small { padding: 5px 10px; font-size: 13px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+
+th, td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background: var(--navy);
+  color: #fff;
+}
+
+tr:nth-child(even) { background: var(--light-bg); }
+
+.actions a { margin-right: 8px; font-size: 13px; }
+
+form.form-box {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 600px;
+}
+
+.form-row {
+  margin-bottom: 14px;
+}
+
+.form-row label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+}
+
+.search-box input {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  font-size: 14px;
+  min-width: 220px;
+}
+
+.alert {
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.alert.success {
+  background: #e6f4ea;
+  color: var(--success);
+  border: 1px solid #b7e1c1;
+}
+
+.alert.error {
+  background: #fbe9e7;
+  color: var(--danger);
+  border: 1px solid #f1c3bd;
+}
+
+.badge {
+  padding: 3px 9px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge.present { background: #e6f4ea; color: var(--success); }
+.badge.absent { background: #fbe9e7; color: var(--danger); }
+
+.report-section {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 26px;
+}
+
+.report-section .filter-row {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.filter-row .form-row { margin-bottom: 0; }
+
+.empty-msg {
+  color: #777;
+  font-style: italic;
+  padding: 16px;
+}
+
+/* Utility classes (used instead of inline style="" attributes) */
+.section-heading {
+  margin: 0;
+}
+
+.section-block {
+  margin-top: 30px;
+}
+
+.no-top-margin {
+  margin-top: 0;
+}
+
+.text-muted {
+  color: #777;
+}
+
+.dept-heading {
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.table-spaced {
+  margin-bottom: 20px;
+}
+
+.cell-strong {
+  font-weight: 700;
+}
+
+.cell-strong-right {
+  text-align: right;
+  font-weight: 700;
+}
+
+/* =====================================================
+   FULL-BLEED LAYOUT (used by the Gallery page so its
+   parallax sections can span the full browser width
+   instead of being capped at the normal 1100px content
+   column).
+   ===================================================== */
+.content-full-bleed {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* =====================================================
+   GALLERY / PARALLAX SCROLLING EFFECT
+   ===================================================== */
+.gallery-intro,
+.gallery-outro {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 20px;
+  text-align: center;
+}
+
+.gallery-outro a {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.parallax-section {
+  position: relative;
+  height: 70vh;
+  min-height: 420px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 3px;
+}
+
+.parallax-bg {
+  position: absolute;
+  top: -20%;
+  left: 0;
+  width: 100%;
+  height: 140%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  will-change: transform;
+}
+
+.parallax-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(31, 56, 100, 0.45) 0%, rgba(31, 56, 100, 0.75) 100%);
+}
+
+.parallax-caption {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  text-align: center;
+  max-width: 720px;
+  padding: 0 28px;
+}
+
+.parallax-caption h2 {
+  color: #fff;
+  font-size: 32px;
+  margin: 0 0 12px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.parallax-caption p {
+  font-size: 17px;
+  margin: 0;
+  color: #f1f1f1;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 600px) {
+  .parallax-section {
+    height: 55vh;
+    min-height: 320px;
+  }
+  .parallax-caption h2 {
+    font-size: 24px;
+  }
+  .parallax-caption p {
+    font-size: 15px;
+  }
+}
+
+/* =====================================================
+   LOGIN PAGE
+   ===================================================== */
+.login-body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.login-split {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left: photo panel */
+.login-photo-panel {
+  position: relative;
+  flex: 1 1 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  min-height: 260px;
+}
+
+.login-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-photo-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(31, 56, 100, 0.35) 0%, rgba(15, 31, 56, 0.85) 100%);
+}
+
+.login-photo-caption {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  padding: 40px;
+}
+
+.login-photo-caption h2 {
+  color: #fff;
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.login-photo-caption p {
+  margin: 0;
+  color: #e6ebf3;
+  max-width: 380px;
+}
+
+/* Right: form panel */
+.login-form-panel {
+  flex: 1 1 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f8fa;
+  padding: 40px 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+}
+
+.login-brand {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.login-title {
+  color: var(--navy);
+  font-size: 24px;
+  margin: 6px 0 2px;
+}
+
+.login-form {
+  border: none;
+  padding: 0;
+  margin-top: 18px;
+  text-align: left;
+  max-width: none;
+}
+
+.btn-full {
+  width: 100%;
+  text-align: center;
+}
+
+@media (max-width: 780px) {
+  .login-split {
+    flex-direction: column;
+  }
+  .login-photo-panel {
+    min-height: 220px;
+  }
+  .login-form-panel {
+    padding: 32px 20px;
+  }
+}
+
+/* =====================================================
+   NAV: CURRENT USER / LOGOUT
+   ===================================================== */
+.nav-user {
+  color: #dbe3ee;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+.nav-logout {
+  background: var(--danger);
+  border-radius: 4px;
+  padding: 6px 12px;
+  margin-left: 10px;
+}
+
+.nav-logout:hover {
+  background: #8f1f19;
+}
